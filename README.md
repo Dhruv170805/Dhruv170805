@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td width="172" align="center" valign="middle">
-      <img src="./assets/avatar.jpg" width="144" height="144" alt="Dhruv Patel — 17 Bugs" />
+      <img src="./assets/avatar.png" width="144" height="144" alt="Dhruv Patel — 17 Bugs" />
     </td>
     <td valign="middle">
       <h1>Dhruv Patel</h1>
@@ -27,14 +27,13 @@
 
 ---
 
-<table>
-  <tr>
-    <td width="25%" align="center"><strong>Current Role</strong><br /><sub>Full-Stack Developer<br />Print Electronics</sub></td>
-    <td width="25%" align="center"><strong>Core Stack</strong><br /><sub>TypeScript · .NET 10<br />Next.js 16 · Flutter</sub></td>
-    <td width="25%" align="center"><strong>Systems Shipped</strong><br /><sub>12 Enterprise Apps<br />10+ Studio & Side Builds</sub></td>
-    <td width="25%" align="center"><strong>Security & Sync</strong><br /><sub>SignalR · Socket.IO · SSE<br />ML-DSA-65 / ML-KEM-768</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+    <img src="./assets/stats-dark.svg" alt="Developer Snapshot" width="100%" />
+  </picture>
+</p>
 
 I build full-stack web, desktop, and mobile systems end-to-end—from database schema design and offline-first sync to containerized deployment. Most of my recent work focuses on replacing manual enterprise workflows and shipping shared monorepo architectures.
 
@@ -42,12 +41,47 @@ I build full-stack web, desktop, and mobile systems end-to-end—from database s
 
 ## Featured Projects
 
-| Project | Overview | Core Stack | Links |
-| :--- | :--- | :--- | :--- |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/logos/17bugs-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/logos/17bugs-light.svg" /><img src="./assets/logos/17bugs-dark.svg" alt="17Bugs Studio" width="20" height="20" align="middle" /></picture> **17Bugs Studio** | Multi-app Turborepo monorepo uniting studio web apps, shared `@repo/*` packages, and Node.js microservices (`17Docs`, `17Realtime`). | TypeScript, pnpm, Next.js 16, React 19, Socket.IO, Zod v4 | [Repo](https://github.com/Dhruv170805/17Bugs-Studio) · [Portfolio](https://portfolio-delta-fawn-p7cwxkrlxn.vercel.app) |
-| <img src="./assets/logos/17pay.svg" alt="17Pay" width="20" height="20" align="middle" /> **17Pay** | Multi-tenant direct UPI payment & notification engine with QR pairing, Android listener, SSE live updates, and post-quantum signed APIs. | Node.js, Drizzle, SQLite, Kotlin, SSE, ML-DSA-65 / ML-KEM-768 | [Repo](https://github.com/Dhruv170805/17pay) |
-| <img src="./assets/logos/dhana.svg" alt="17 Dhana" width="20" height="20" align="middle" /> **17 Dhana (धन)** | Personal finance & wealth tracker with integer-paise passbook, AMFI NAV/XIRR sync, cashflow forecasting, and Kotlin companion app. | Next.js 16, Prisma, PostgreSQL, Kotlin, WebAuthn, ExcelJS | [Live](https://money-tracker-phi-eight.vercel.app) · [Repo](https://github.com/Dhruv170805/money-tracker) |
-| <img src="./assets/logos/17dine.svg" alt="17Dine" width="20" height="20" align="middle" /> **17Dine** | Restaurant POS & Kitchen Display System (KDS) with table QR menus, recipe BOM inventory tracking, and tax/sales CSV exports. | Next.js 16, React 19, MongoDB, Socket.IO, Flutter, `@repo/pay` | [Live](https://restaurant-billing-app-two.vercel.app) · [Repo](https://github.com/Dhruv170805/restaurant-billing-app) |
+<table>
+  <thead>
+    <tr>
+      <th align="center" width="44"></th>
+      <th align="left">Project</th>
+      <th align="left">Overview</th>
+      <th align="left">Core Stack</th>
+      <th align="left">Links</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/logos/17bugs-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/logos/17bugs-light.svg" /><img src="./assets/logos/17bugs-dark.svg" alt="17Bugs Studio" width="24" height="24" /></picture></td>
+      <td valign="middle"><strong>17Bugs&nbsp;Studio</strong></td>
+      <td valign="middle">Multi-app Turborepo monorepo uniting studio web apps, shared <code>@repo/*</code> packages, and Node.js microservices (<code>17Docs</code>, <code>17Realtime</code>).</td>
+      <td valign="middle">TypeScript, pnpm, Next.js&nbsp;16, React&nbsp;19, Socket.IO, Zod&nbsp;v4</td>
+      <td valign="middle"><a href="https://github.com/Dhruv170805/17Bugs-Studio">Repo</a><br /><a href="https://portfolio-delta-fawn-p7cwxkrlxn.vercel.app">Portfolio</a></td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle"><img src="./assets/logos/17pay.svg" alt="17Pay" width="24" height="24" /></td>
+      <td valign="middle"><strong>17Pay</strong></td>
+      <td valign="middle">Multi-tenant direct UPI payment &amp; notification engine with QR pairing, Android listener, SSE live updates, and post-quantum signed APIs.</td>
+      <td valign="middle">Node.js, Drizzle, SQLite, Kotlin, SSE, ML-DSA-65 / ML-KEM-768</td>
+      <td valign="middle"><a href="https://github.com/Dhruv170805/17pay">Repo</a></td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle"><img src="./assets/logos/dhana.svg" alt="17 Dhana" width="24" height="24" /></td>
+      <td valign="middle"><strong>17&nbsp;Dhana&nbsp;(धन)</strong></td>
+      <td valign="middle">Personal finance &amp; wealth tracker with integer-paise passbook, AMFI NAV/XIRR sync, cashflow forecasting, and Kotlin companion app.</td>
+      <td valign="middle">Next.js&nbsp;16, Prisma, PostgreSQL, Kotlin, WebAuthn, ExcelJS</td>
+      <td valign="middle"><a href="https://money-tracker-phi-eight.vercel.app">Live</a><br /><a href="https://github.com/Dhruv170805/money-tracker">Repo</a></td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle"><img src="./assets/logos/17dine.svg" alt="17Dine" width="24" height="24" /></td>
+      <td valign="middle"><strong>17Dine</strong></td>
+      <td valign="middle">Restaurant POS &amp; Kitchen Display System (KDS) with table QR menus, recipe BOM inventory tracking, and tax/sales CSV exports.</td>
+      <td valign="middle">Next.js&nbsp;16, React&nbsp;19, MongoDB, Socket.IO, Flutter, <code>@repo/pay</code></td>
+      <td valign="middle"><a href="https://restaurant-billing-app-two.vercel.app">Live</a><br /><a href="https://github.com/Dhruv170805/restaurant-billing-app">Repo</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <details>
 <summary><strong>Architecture notes — Featured Projects</strong></summary>
@@ -106,14 +140,54 @@ I build full-stack web, desktop, and mobile systems end-to-end—from database s
 
 ## More Projects
 
-| Project | Description | Links |
-| :--- | :--- | :--- |
-| <img src="./assets/logos/batch-memory.svg" alt="Batch Memory" width="18" height="18" align="middle" /> **Batch Memory** | Multi-tenant batch archive CMS with custom `/site/[slug]` URLs, live CSS theming & Canvas 2D ID card export. | [Live](https://batch-memory-2022-2026.vercel.app) · [Repo](https://github.com/Dhruv170805/batch-memory-2022-2026) |
-| **Assignment & Notes** | Academic portal with dynamic `upi://pay` links, UTR verification ledger & async DNS MX email validation. | [Live](https://lasttimeassignment.in) · [Repo](https://github.com/Dhruv170805/assigment---notes) |
-| **Engineering Mind Gym** | Interactive CS platform with 8 tracks, an in-browser Virtual Filesystem (VFS) terminal & heap visualizers. | [Repo](https://github.com/Dhruv170805/codegym) |
-| **Royal Gujarati Wedding (T-M)** | Interactive palace invitation portal, procedural SVG mandalas & Playwright + FFmpeg 1080×1920 reel pipeline. | [Live](https://dhruv170805.github.io/T-M/) · [Repo](https://github.com/Dhruv170805/T-M) |
-| **Irving Homes** | 9-page luxury real estate portal with mortgage/tax amortization calculator & URL-persisted filters. | [Repo](https://github.com/Dhruv170805/real_estate) |
-| <img src="./assets/logos/devfix.svg" alt="DevFix Techworks" width="18" height="18" align="middle" /> **DevFix Techworks** | Next.js 15 corporate service directory paired with an internal MongoDB CRM dashboard. | Client Build |
+<table>
+  <thead>
+    <tr>
+      <th align="center" width="44"></th>
+      <th align="left">Project</th>
+      <th align="left">Description</th>
+      <th align="left">Links</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center" valign="middle"><img src="./assets/logos/batch-memory.svg" alt="Batch Memory" width="22" height="22" /></td>
+      <td valign="middle"><strong>Batch&nbsp;Memory</strong></td>
+      <td valign="middle">Multi-tenant batch archive CMS with custom <code>/site/[slug]</code> URLs, live CSS theming &amp; Canvas 2D ID card export.</td>
+      <td valign="middle"><a href="https://batch-memory-2022-2026.vercel.app">Live</a><br /><a href="https://github.com/Dhruv170805/batch-memory-2022-2026">Repo</a></td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle"><sub>A&amp;N</sub></td>
+      <td valign="middle"><strong>Assignment&nbsp;&amp;&nbsp;Notes</strong></td>
+      <td valign="middle">Academic portal with dynamic <code>upi://pay</code> links, UTR verification ledger &amp; async DNS MX email validation.</td>
+      <td valign="middle"><a href="https://lasttimeassignment.in">Live</a><br /><a href="https://github.com/Dhruv170805/assigment---notes">Repo</a></td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle"><sub>MG</sub></td>
+      <td valign="middle"><strong>Engineering&nbsp;Mind&nbsp;Gym</strong></td>
+      <td valign="middle">Interactive CS platform with 8 tracks, an in-browser Virtual Filesystem (VFS) terminal &amp; heap visualizers.</td>
+      <td valign="middle"><a href="https://github.com/Dhruv170805/codegym">Repo</a></td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle"><sub>T-M</sub></td>
+      <td valign="middle"><strong>Royal&nbsp;Gujarati&nbsp;Wedding</strong></td>
+      <td valign="middle">Interactive palace invitation portal, procedural SVG mandalas &amp; Playwright + FFmpeg 1080×1920 reel pipeline.</td>
+      <td valign="middle"><a href="https://dhruv170805.github.io/T-M/">Live</a><br /><a href="https://github.com/Dhruv170805/T-M">Repo</a></td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle"><sub>IH</sub></td>
+      <td valign="middle"><strong>Irving&nbsp;Homes</strong></td>
+      <td valign="middle">9-page luxury real estate portal with mortgage/tax amortization calculator &amp; URL-persisted filters.</td>
+      <td valign="middle"><a href="https://github.com/Dhruv170805/real_estate">Repo</a></td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle"><img src="./assets/logos/devfix.svg" alt="DevFix Techworks" width="22" height="22" /></td>
+      <td valign="middle"><strong>DevFix&nbsp;Techworks</strong></td>
+      <td valign="middle">Next.js 15 corporate service directory paired with an internal MongoDB CRM dashboard.</td>
+      <td valign="middle"><sub>Client&nbsp;Build</sub></td>
+    </tr>
+  </tbody>
+</table>
 
 <sub>Also on GitHub: **AI-Image-Detective** (JS) · **MentorOSS** ([Live](https://mentoross-two.vercel.app)) · **Car-Price-Predictor** (ML) · **Phone-private-server** (JS) · **Web-Scraping / Table_data** (Python / Selenium)</sub>
 

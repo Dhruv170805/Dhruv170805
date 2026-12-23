@@ -1,5 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="118" height="32" viewBox="0 0 118 32" role="img" aria-label="17Bugs Studio">
-  <rect x="0.5" y="0.5" width="117" height="31" rx="8" fill="#1C1A12" stroke="#5A4A14" />
-  <rect x="8.5" y="10" width="12" height="12" rx="3" fill="#FACC15"/><text x="14.5" y="18.6" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="7.3" font-weight="800" fill="#111827">17</text>
-  <text x="26" y="20.2" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.8" font-weight="600" fill="#FEF3C7" letter-spacing="-0.1">17Bugs Studio</text>
+  <defs>
+    <linearGradient id="g_studio_dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#242014" />
+      <stop offset="100%" stop-color="#16140D" />
+    </linearGradient>
+    <linearGradient id="s_studio_dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14" />
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <path d="M 106.99 0.60 L 110.17 0.65 L 111.73 0.81 L 112.94 1.07 L 113.95 1.44 L 114.79 1.91 L 115.50 2.50 L 116.09 3.21 L 116.56 4.05 L 116.93 5.06 L 117.19 6.27 L 117.35 7.83 L 117.40 11.01 L 117.40 20.99 L 117.35 24.17 L 117.19 25.73 L 116.93 26.94 L 116.56 27.95 L 116.09 28.79 L 115.50 29.50 L 114.79 30.09 L 113.95 30.56 L 112.94 30.93 L 111.73 31.19 L 110.17 31.35 L 106.99 31.40 L 11.01 31.40 L 7.83 31.35 L 6.27 31.19 L 5.06 30.93 L 4.05 30.56 L 3.21 30.09 L 2.50 29.50 L 1.91 28.79 L 1.44 27.95 L 1.07 26.94 L 0.81 25.73 L 0.65 24.17 L 0.60 20.99 L 0.60 11.01 L 0.65 7.83 L 0.81 6.27 L 1.07 5.06 L 1.44 4.05 L 1.91 3.21 L 2.50 2.50 L 3.21 1.91 L 4.05 1.44 L 5.06 1.07 L 6.27 0.81 L 7.83 0.65 L 11.01 0.60 Z" fill="url(#g_studio_dark)" stroke="#5A4B1A" stroke-width="1" />
+  <path d="M 107.00 1.40 L 109.88 1.45 L 111.29 1.59 L 112.38 1.82 L 113.28 2.15 L 114.04 2.58 L 114.68 3.12 L 115.22 3.76 L 115.65 4.52 L 115.98 5.42 L 116.21 6.51 L 116.35 7.92 L 116.40 10.80 L 116.40 21.20 L 116.35 24.08 L 116.21 25.49 L 115.98 26.58 L 115.65 27.48 L 115.22 28.24 L 114.68 28.88 L 114.04 29.42 L 113.28 29.85 L 112.38 30.18 L 111.29 30.41 L 109.88 30.55 L 107.00 30.60 L 11.00 30.60 L 8.12 30.55 L 6.71 30.41 L 5.62 30.18 L 4.72 29.85 L 3.96 29.42 L 3.32 28.88 L 2.78 28.24 L 2.35 27.48 L 2.02 26.58 L 1.79 25.49 L 1.65 24.08 L 1.60 21.20 L 1.60 10.80 L 1.65 7.92 L 1.79 6.51 L 2.02 5.42 L 2.35 4.52 L 2.78 3.76 L 3.32 3.12 L 3.96 2.58 L 4.72 2.15 L 5.62 1.82 L 6.71 1.59 L 8.12 1.45 L 11.00 1.40 Z" fill="none" stroke="url(#s_studio_dark)" stroke-width="0.9" />
+  <rect x="8.5" y="10" width="12" height="12" rx="3.2" fill="#FACC15"/><text x="14.5" y="18.6" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="7.3" font-weight="800" fill="#111827">17</text>
+  <text x="26" y="20.2" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.7" font-weight="600" fill="#FEF3C7" letter-spacing="-0.12">17Bugs Studio</text>
 </svg>
