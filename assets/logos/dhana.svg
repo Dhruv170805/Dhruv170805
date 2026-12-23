@@ -2,24 +2,24 @@
   <defs>
     <!-- Electric Blue to Cyan Gradient for the 'D' -->
     <linearGradient id="dhanaBlueGrad" x1="20" y1="90" x2="90" y2="10" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stopColor="#1d4ed8" />
-      <stop offset="35%" stopColor="#2563eb" />
-      <stop offset="70%" stopColor="#0284c7" />
-      <stop offset="100%" stopColor="#06b6d4" />
+      <stop offset="0%" stop-color="#1d4ed8" />
+      <stop offset="35%" stop-color="#2563eb" />
+      <stop offset="70%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#06b6d4" />
     </linearGradient>
 
     <!-- Outer Golden Sprout Leaf -->
     <linearGradient id="dhanaGoldGrad1" x1="5" y1="80" x2="25" y2="40" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stopColor="#ea580c" />
-      <stop offset="50%" stopColor="#f59e0b" />
-      <stop offset="100%" stopColor="#fbbf24" />
+      <stop offset="0%" stop-color="#ea580c" />
+      <stop offset="50%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#fbbf24" />
     </linearGradient>
 
     <!-- Inner Bright Golden Sprout Leaf -->
     <linearGradient id="dhanaGoldGrad2" x1="18" y1="70" x2="38" y2="25" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stopColor="#f59e0b" />
-      <stop offset="60%" stopColor="#fbbf24" />
-      <stop offset="100%" stopColor="#fde047" />
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="60%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#fde047" />
     </linearGradient>
 
     <!-- Subtle Drop Shadow -->
