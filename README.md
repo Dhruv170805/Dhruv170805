@@ -28,9 +28,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
-    <img src="./assets/stats-dark.svg" alt="Developer Snapshot" width="820" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/snapshot-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/cards/snapshot-light.svg" />
+    <img src="./assets/cards/snapshot-dark.svg" alt="Developer Snapshot" width="820" />
   </picture>
 </p>
 
