@@ -62,7 +62,7 @@ I build full-stack web, desktop, and mobile systems end-to-end—from database s
   </sub>
 </p>
 
-<details>
+<details open>
 <summary><strong>Architecture notes — Featured Projects</strong></summary>
 
 <br />
@@ -78,8 +78,6 @@ I build full-stack web, desktop, and mobile systems end-to-end—from database s
 
 ## Enterprise Systems
 
-<img src="./assets/logos/print-electronics.png" alt="Print Electronics" height="20" align="middle" /> Internal production platforms architected and built at **Print Electronics Equipment Pvt. Ltd.** (Apr 2026 – Present).
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/enterprise-grid-dark.svg" />
@@ -88,7 +86,7 @@ I build full-stack web, desktop, and mobile systems end-to-end—from database s
   </picture>
 </p>
 
-<details>
+<details open>
 <summary><strong>Standout engineering decisions — Enterprise Systems</strong></summary>
 
 <br />
