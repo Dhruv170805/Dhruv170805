@@ -1,0 +1,241 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%" fill="none">
+  <defs>
+    <!-- Liquid 24K Champagne Gold Metallic Gradient -->
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF9E6" />
+      <stop offset="25%" stop-color="#F5E4A8" />
+      <stop offset="50%" stop-color="#D4AF37" />
+      <stop offset="75%" stop-color="#AA771C" />
+      <stop offset="100%" stop-color="#694B0B" />
+    </linearGradient>
+
+    <!-- Warm Highlight Gold for Ribbon & Borders -->
+    <linearGradient id="goldRibbon" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#AA771C" />
+      <stop offset="20%" stop-color="#F5E4A8" />
+      <stop offset="50%" stop-color="#FFF9E6" />
+      <stop offset="80%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#AA771C" />
+    </linearGradient>
+
+    <!-- Midnight Obsidian Navy for Architectural Roofs & Trees -->
+    <linearGradient id="midnightNavy" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#141E2E" />
+      <stop offset="100%" stop-color="#070B12" />
+    </linearGradient>
+
+    <!-- Collegiate Facade Cream -->
+    <linearGradient id="campusFacade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FDFBF7" />
+      <stop offset="100%" stop-color="#E5DEC9" />
+    </linearGradient>
+
+    <!-- Ambient Core Radiance -->
+    <radialGradient id="sunburst" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.22" />
+      <stop offset="60%" stop-color="#D4AF37" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- ── 1. AMBIENT SKY RADIANCE ─────────────────────────────────────── -->
+  <circle cx="300" cy="180" r="170" fill="url(#sunburst)" />
+
+  <!-- ── 2. ARCHING DOME / TOP CRESCENT HALO ─────────────────────────── -->
+  <!-- Top Gold Arch Ribbon -->
+  <path
+    d="M 120 220 C 120 90, 480 90, 480 220 C 465 195, 410 80, 300 80 C 190 80, 135 195, 120 220 Z"
+    fill="url(#goldRibbon)"
+    opacity="0.9"
+  />
+
+  <!-- Inner Midnight Arch Lining -->
+  <path
+    d="M 140 215 C 150 115, 450 115, 460 215 C 445 130, 390 98, 300 98 C 210 98, 155 130, 140 215 Z"
+    fill="url(#midnightNavy)"
+    opacity="0.7"
+  />
+
+  <!-- ── 3. SOARING BIRDS IN THE SKY ─────────────────────────────────── -->
+  <g fill="url(#goldGrad)" opacity="0.85">
+    <!-- Bird 1 (High right) -->
+    <path d="M 365 92 Q 373 85 379 90 Q 385 85 393 92 Q 383 90 379 96 Q 375 90 365 92 Z" />
+    <!-- Bird 2 (Mid right) -->
+    <path d="M 388 108 Q 394 102 399 106 Q 404 102 410 108 Q 402 106 399 111 Q 396 106 388 108 Z" />
+    <!-- Bird 3 (Lower left) -->
+    <path d="M 345 112 Q 350 107 354 110 Q 358 107 363 112 Q 356 110 354 114 Q 352 110 345 112 Z" />
+  </g>
+
+  <!-- ── 4. FLANKING TREE CANOPY SILHOUETTES ──────────────────────────── -->
+  <g fill="url(#midnightNavy)">
+    <!-- Left Trees -->
+    <circle cx="130" cy="210" r="28" />
+    <circle cx="155" cy="190" r="32" />
+    <circle cx="185" cy="180" r="30" />
+    <circle cx="215" cy="190" r="28" />
+    <!-- Right Trees -->
+    <circle cx="470" cy="210" r="28" />
+    <circle cx="445" cy="190" r="32" />
+    <circle cx="415" cy="180" r="30" />
+    <circle cx="385" cy="190" r="28" />
+  </g>
+
+  <!-- ── 5. COLLEGE CAMPUS & CENTRAL CLOCK TOWER ──────────────────────── -->
+  <!-- Left Academic Wing -->
+  <g id="campus-left-wing">
+    <polygon points="140,220 225,220 225,145 155,135" fill="url(#campusFacade)" stroke="url(#goldGrad)" stroke-width="1.2" />
+    <!-- Roof pediment -->
+    <polygon points="135,135 225,125 225,145 150,145" fill="url(#midnightNavy)" />
+    <!-- Windows Left Wing -->
+    <rect x="160" y="155" width="12" height="18" rx="2" fill="#141E2E" />
+    <rect x="180" y="155" width="12" height="18" rx="2" fill="#141E2E" />
+    <rect x="200" y="155" width="12" height="18" rx="2" fill="#141E2E" />
+    <rect x="160" y="182" width="12" height="18" rx="2" fill="#141E2E" />
+    <rect x="180" y="182" width="12" height="18" rx="2" fill="#141E2E" />
+    <rect x="200" y="182" width="12" height="18" rx="2" fill="#141E2E" />
+  </g>
+
+  <!-- Right Academic Wing -->
+  <g id="campus-right-wing">
+    <polygon points="375,220 460,220 445,135 375,145" fill="url(#campusFacade)" stroke="url(#goldGrad)" stroke-width="1.2" />
+    <!-- Roof pediment -->
+    <polygon points="375,125 465,135 450,145 375,145" fill="url(#midnightNavy)" />
+    <!-- Windows Right Wing -->
+    <rect x="388" y="155" width="12" height="18" rx="2" fill="#141E2E" />
+    <rect x="408" y="155" width="12" height="18" rx="2" fill="#141E2E" />
+    <rect x="428" y="155" width="12" height="18" rx="2" fill="#141E2E" />
+    <rect x="388" y="182" width="12" height="18" rx="2" fill="#141E2E" />
+    <rect x="408" y="182" width="12" height="18" rx="2" fill="#141E2E" />
+    <rect x="428" y="182" width="12" height="18" rx="2" fill="#141E2E" />
+  </g>
+
+  <!-- Central Clock Tower -->
+  <g id="clock-tower">
+    <!-- Tower Main Shaft -->
+    <rect x="270" y="105" width="60" height="115" fill="url(#campusFacade)" stroke="url(#goldGrad)" stroke-width="1.5" />
+    
+    <!-- Central Portico Entry Arch -->
+    <path d="M 285 220 L 285 180 C 285 172, 315 172, 315 180 L 315 220 Z" fill="#141E2E" />
+    
+    <!-- Vertical Pilasters -->
+    <line x1="278" y1="140" x2="278" y2="215" stroke="url(#goldGrad)" stroke-width="1.5" />
+    <line x1="322" y1="140" x2="322" y2="215" stroke="url(#goldGrad)" stroke-width="1.5" />
+
+    <!-- Upper Belfry / Clock Stage -->
+    <rect x="275" y="85" width="50" height="30" fill="url(#campusFacade)" stroke="url(#goldGrad)" stroke-width="1.2" />
+    
+    <!-- Cupola Dome Roof -->
+    <path d="M 275 85 C 275 62, 325 62, 325 85 Z" fill="url(#midnightNavy)" stroke="url(#goldGrad)" stroke-width="1.5" />
+    
+    <!-- Spire & Finial -->
+    <line x1="300" y1="62" x2="300" y2="50" stroke="url(#goldGrad)" stroke-width="2.2" stroke-linecap="round" />
+    <circle cx="300" cy="48" r="2.5" fill="url(#goldGrad)" />
+
+    <!-- Clock Face -->
+    <circle cx="300" cy="100" r="10" fill="#FFFBF2" stroke="url(#goldGrad)" stroke-width="1.5" />
+    <!-- Clock Hands (Pointing to graduation hour) -->
+    <line x1="300" y1="100" x2="300" y2="93" stroke="#141E2E" stroke-width="1.2" stroke-linecap="round" />
+    <line x1="300" y1="100" x2="305" y2="100" stroke="#141E2E" stroke-width="1.2" stroke-linecap="round" />
+  </g>
+
+  <!-- ── 6. FOREGROUND GRADUATION MORTARBOARD CAP (CENTERPIECE) ───────── -->
+  <g id="graduation-cap">
+    <!-- Skull Cap Undercarriage -->
+    <path
+      d="M 235 200 C 235 240, 365 240, 365 200 Z"
+      fill="url(#midnightNavy)"
+      stroke="url(#goldGrad)"
+      stroke-width="1.8"
+    />
+    
+    <!-- Mortarboard Diamond Top -->
+    <!-- Left Facet (Shaded) -->
+    <polygon points="300,145 160,195 300,240 300,145" fill="#0E1624" stroke="url(#goldGrad)" stroke-width="2" />
+    <!-- Right Facet (Illuminated Specular) -->
+    <polygon points="300,145 440,195 300,240 300,145" fill="#182438" stroke="url(#goldGrad)" stroke-width="2" />
+
+    <!-- Center Pivot Button -->
+    <circle cx="300" cy="192" r="3.5" fill="url(#goldGrad)" />
+
+    <!-- Golden Tassel Cord Sweeping to Right -->
+    <path
+      d="M 302 192 C 340 195, 395 205, 415 235"
+      stroke="#FFF8DC"
+      stroke-width="2.5"
+      stroke-linecap="round"
+      fill="none"
+    />
+    
+    <!-- Tassel Hang & Fringe -->
+    <circle cx="415" cy="237" r="3.5" fill="url(#goldGrad)" />
+    <!-- Tassel Skirt/Fringe -->
+    <path
+      d="M 411 240 L 419 240 L 423 280 C 419 283, 411 283, 407 280 Z"
+      fill="url(#goldRibbon)"
+      stroke="#694B0B"
+      stroke-width="0.8"
+    />
+  </g>
+
+  <!-- ── 7. SWEEPING LOWER GOLDEN RIBBONS ────────────────────────────── -->
+  <g id="gold-ribbon-sweep">
+    <!-- Upper Ribbon Banner -->
+    <path
+      d="M 60 268 C 160 215, 440 215, 540 268 C 440 226, 160 226, 60 268 Z"
+      fill="url(#goldRibbon)"
+    />
+    <!-- Lower Ribbon Contour -->
+    <path
+      d="M 85 272 C 180 230, 420 230, 515 272 C 420 238, 180 238, 85 272 Z"
+      fill="url(#goldGrad)"
+      opacity="0.6"
+    />
+  </g>
+
+  <!-- ── 8. MAJESTIC YEAR TYPOGRAPHY: 2022 - 2026 ────────────────────── -->
+  <g id="years-typography" filter="drop-shadow(0px 8px 16px rgba(0,0,0,0.8))">
+    <text
+      x="300"
+      y="312"
+      text-anchor="middle"
+      fill="url(#goldGrad)"
+      font-family="'Playfair Display', Didot, 'Cinzel', serif"
+      font-size="64"
+      font-weight="900"
+      letter-spacing="4"
+    >
+      2022<tspan fill="#D4AF37" font-weight="700"> – </tspan>2026
+    </text>
+  </g>
+
+  <!-- Lower Gold Ribbon Underline -->
+  <path
+    d="M 60 326 C 180 295, 420 295, 540 326 C 420 305, 180 305, 60 326 Z"
+    fill="url(#goldRibbon)"
+  />
+
+  <!-- ── 9. SUBTITLE: COLLEGE MEMORIES / THE LIVING ARCHIVE ──────────── -->
+  <g id="subtitle">
+    <text
+      x="300"
+      y="358"
+      text-anchor="middle"
+      fill="url(#goldGrad)"
+      font-family="'Montserrat', -apple-system, sans-serif"
+      font-size="12"
+      font-weight="900"
+      letter-spacing="10"
+      opacity="0.95"
+    >
+      COLLEGE MEMORIES
+    </text>
+
+    <!-- Decorative Dividers & Diamond Star -->
+    <line x1="160" y1="375" x2="280" y2="375" stroke="url(#goldGrad)" stroke-width="1" opacity="0.6" />
+    
+    <!-- Central 4-Point Gold Diamond Star -->
+    <polygon points="300,369 303.5,375 300,381 296.5,375" fill="#FFF9E6" />
+    
+    <line x1="320" y1="375" x2="440" y2="375" stroke="url(#goldGrad)" stroke-width="1" opacity="0.6" />
+  </g>
+</svg>

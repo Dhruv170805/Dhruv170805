@@ -8,13 +8,7 @@
       <p><strong>Full-Stack Developer — Web, Desktop, Mobile &amp; Real-Time Systems</strong></p>
       <p><sub>Anand / Vadodara, Gujarat, India · Print Electronics Equipment Pvt. Ltd. · B.E. Computer Engineering (June 2026)</sub></p>
       <p>
-        <a href="https://portfolio-delta-fawn-p7cwxkrlxn.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/buttons/portfolio-light.svg" /><img src="./assets/buttons/portfolio-dark.svg" alt="Portfolio" height="34" /></picture></a>
-        &nbsp;
-        <a href="https://www.linkedin.com/in/dhruv-patel-3a3063266"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/buttons/linkedin-light.svg" /><img src="./assets/buttons/linkedin-dark.svg" alt="LinkedIn" height="34" /></picture></a>
-        &nbsp;
-        <a href="mailto:dhruvpatel2178@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/buttons/email-light.svg" /><img src="./assets/buttons/email-dark.svg" alt="Email" height="34" /></picture></a>
-        &nbsp;
-        <a href="https://github.com/Dhruv170805/17Bugs-Studio"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/studio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/buttons/studio-light.svg" /><img src="./assets/buttons/studio-dark.svg" alt="17Bugs Studio" height="34" /></picture></a>
+        <a href="https://portfolio-delta-fawn-p7cwxkrlxn.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/buttons/portfolio-light.svg" /><img src="./assets/buttons/portfolio-dark.svg" alt="Portfolio" height="32" /></picture></a> <a href="https://www.linkedin.com/in/dhruv-patel-3a3063266"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/buttons/linkedin-light.svg" /><img src="./assets/buttons/linkedin-dark.svg" alt="LinkedIn" height="32" /></picture></a> <a href="mailto:dhruvpatel2178@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/buttons/email-light.svg" /><img src="./assets/buttons/email-dark.svg" alt="Email" height="32" /></picture></a> <a href="https://github.com/Dhruv170805/17Bugs-Studio"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/studio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/buttons/studio-light.svg" /><img src="./assets/buttons/studio-dark.svg" alt="17Bugs Studio" height="32" /></picture></a>
       </p>
     </td>
   </tr>
@@ -50,10 +44,10 @@ I build full-stack web, desktop, and mobile systems end-to-end—from database s
 
 | Project | Overview | Core Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **17Bugs Studio** | Multi-app Turborepo monorepo uniting studio web apps, shared `@repo/*` packages, and Node.js microservices (`17Docs`, `17Realtime`). | TypeScript, pnpm, Next.js 16, React 19, Socket.IO, Zod v4 | [Repo](https://github.com/Dhruv170805/17Bugs-Studio) · [Portfolio](https://portfolio-delta-fawn-p7cwxkrlxn.vercel.app) |
-| **17Pay** | Multi-tenant direct UPI payment & notification engine with QR pairing, Android listener, SSE live updates, and post-quantum signed APIs. | Node.js, Drizzle, SQLite, Kotlin, SSE, ML-DSA-65 / ML-KEM-768 | [Repo](https://github.com/Dhruv170805/17pay) |
-| **17 Dhana (धन)** | Personal finance & wealth tracker with integer-paise passbook, AMFI NAV/XIRR sync, cashflow forecasting, and Kotlin companion app. | Next.js 16, Prisma, PostgreSQL, Kotlin, WebAuthn, ExcelJS | [Live](https://money-tracker-phi-eight.vercel.app) · [Repo](https://github.com/Dhruv170805/money-tracker) |
-| **17Dine** | Restaurant POS & Kitchen Display System (KDS) with table QR menus, recipe BOM inventory tracking, and tax/sales CSV exports. | Next.js 16, React 19, MongoDB, Socket.IO, Flutter, `@repo/pay` | [Live](https://restaurant-billing-app-two.vercel.app) · [Repo](https://github.com/Dhruv170805/restaurant-billing-app) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/logos/17bugs-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/logos/17bugs-light.svg" /><img src="./assets/logos/17bugs-dark.svg" alt="17Bugs Studio" width="20" height="20" align="middle" /></picture> **17Bugs Studio** | Multi-app Turborepo monorepo uniting studio web apps, shared `@repo/*` packages, and Node.js microservices (`17Docs`, `17Realtime`). | TypeScript, pnpm, Next.js 16, React 19, Socket.IO, Zod v4 | [Repo](https://github.com/Dhruv170805/17Bugs-Studio) · [Portfolio](https://portfolio-delta-fawn-p7cwxkrlxn.vercel.app) |
+| <img src="./assets/logos/17pay.svg" alt="17Pay" width="20" height="20" align="middle" /> **17Pay** | Multi-tenant direct UPI payment & notification engine with QR pairing, Android listener, SSE live updates, and post-quantum signed APIs. | Node.js, Drizzle, SQLite, Kotlin, SSE, ML-DSA-65 / ML-KEM-768 | [Repo](https://github.com/Dhruv170805/17pay) |
+| <img src="./assets/logos/dhana.svg" alt="17 Dhana" width="20" height="20" align="middle" /> **17 Dhana (धन)** | Personal finance & wealth tracker with integer-paise passbook, AMFI NAV/XIRR sync, cashflow forecasting, and Kotlin companion app. | Next.js 16, Prisma, PostgreSQL, Kotlin, WebAuthn, ExcelJS | [Live](https://money-tracker-phi-eight.vercel.app) · [Repo](https://github.com/Dhruv170805/money-tracker) |
+| <img src="./assets/logos/17dine.svg" alt="17Dine" width="20" height="20" align="middle" /> **17Dine** | Restaurant POS & Kitchen Display System (KDS) with table QR menus, recipe BOM inventory tracking, and tax/sales CSV exports. | Next.js 16, React 19, MongoDB, Socket.IO, Flutter, `@repo/pay` | [Live](https://restaurant-billing-app-two.vercel.app) · [Repo](https://github.com/Dhruv170805/restaurant-billing-app) |
 
 <details>
 <summary><strong>Architecture notes — Featured Projects</strong></summary>
@@ -71,7 +65,7 @@ I build full-stack web, desktop, and mobile systems end-to-end—from database s
 
 ## Enterprise Systems
 
-Internal production platforms architected and built at **Print Electronics Equipment Pvt. Ltd.** (Apr 2026 – Present).
+<img src="./assets/logos/print-electronics.png" alt="Print Electronics" height="20" align="middle" /> Internal production platforms architected and built at **Print Electronics Equipment Pvt. Ltd.** (Apr 2026 – Present).
 
 | System | Domain | Stack |
 | :--- | :--- | :--- |
@@ -114,12 +108,12 @@ Internal production platforms architected and built at **Print Electronics Equip
 
 | Project | Description | Links |
 | :--- | :--- | :--- |
-| **Batch Memory** | Multi-tenant batch archive CMS with custom `/site/[slug]` URLs, live CSS theming & Canvas 2D ID card export. | [Live](https://batch-memory-2022-2026.vercel.app) · [Repo](https://github.com/Dhruv170805/batch-memory-2022-2026) |
+| <img src="./assets/logos/batch-memory.svg" alt="Batch Memory" width="18" height="18" align="middle" /> **Batch Memory** | Multi-tenant batch archive CMS with custom `/site/[slug]` URLs, live CSS theming & Canvas 2D ID card export. | [Live](https://batch-memory-2022-2026.vercel.app) · [Repo](https://github.com/Dhruv170805/batch-memory-2022-2026) |
 | **Assignment & Notes** | Academic portal with dynamic `upi://pay` links, UTR verification ledger & async DNS MX email validation. | [Live](https://lasttimeassignment.in) · [Repo](https://github.com/Dhruv170805/assigment---notes) |
 | **Engineering Mind Gym** | Interactive CS platform with 8 tracks, an in-browser Virtual Filesystem (VFS) terminal & heap visualizers. | [Repo](https://github.com/Dhruv170805/codegym) |
 | **Royal Gujarati Wedding (T-M)** | Interactive palace invitation portal, procedural SVG mandalas & Playwright + FFmpeg 1080×1920 reel pipeline. | [Live](https://dhruv170805.github.io/T-M/) · [Repo](https://github.com/Dhruv170805/T-M) |
 | **Irving Homes** | 9-page luxury real estate portal with mortgage/tax amortization calculator & URL-persisted filters. | [Repo](https://github.com/Dhruv170805/real_estate) |
-| **DevFix Techworks** | Next.js 15 corporate service directory paired with an internal MongoDB CRM dashboard. | Client Build |
+| <img src="./assets/logos/devfix.svg" alt="DevFix Techworks" width="18" height="18" align="middle" /> **DevFix Techworks** | Next.js 15 corporate service directory paired with an internal MongoDB CRM dashboard. | Client Build |
 
 <sub>Also on GitHub: **AI-Image-Detective** (JS) · **MentorOSS** ([Live](https://mentoross-two.vercel.app)) · **Car-Price-Predictor** (ML) · **Phone-private-server** (JS) · **Web-Scraping / Table_data** (Python / Selenium)</sub>
 
@@ -158,8 +152,8 @@ Internal production platforms architected and built at **Print Electronics Equip
 
 <br />
 
-<a href="https://www.linkedin.com/in/dhruv-patel-3a3063266"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/buttons/linkedin-light.svg" /><img src="./assets/buttons/linkedin-dark.svg" alt="LinkedIn" height="34" /></picture></a>
-&nbsp;
-<a href="mailto:dhruvpatel2178@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/buttons/email-light.svg" /><img src="./assets/buttons/email-dark.svg" alt="Email" height="34" /></picture></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/dhruv-patel-3a3063266"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/buttons/linkedin-light.svg" /><img src="./assets/buttons/linkedin-dark.svg" alt="LinkedIn" height="32" /></picture></a> <a href="mailto:dhruvpatel2178@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/buttons/email-light.svg" /><img src="./assets/buttons/email-dark.svg" alt="Email" height="32" /></picture></a>
+</p>
 
 </div>
