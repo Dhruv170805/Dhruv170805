@@ -1,0 +1,246 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="208" viewBox="0 0 820 208" role="img" aria-label="More Projects"><clipPath id="more_clip_light"><path d="M 801.62 0.60 L 807.06 0.69 L 809.72 0.95 L 811.79 1.40 L 813.50 2.03 L 814.94 2.84 L 816.16 3.84 L 817.16 5.06 L 817.97 6.50 L 818.60 8.21 L 819.05 10.28 L 819.31 12.94 L 819.40 18.38 L 819.40 189.62 L 819.31 195.06 L 819.05 197.72 L 818.60 199.79 L 817.97 201.50 L 817.16 202.94 L 816.16 204.16 L 814.94 205.16 L 813.50 205.97 L 811.79 206.60 L 809.72 207.05 L 807.06 207.31 L 801.62 207.40 L 18.38 207.40 L 12.94 207.31 L 10.28 207.05 L 8.21 206.60 L 6.50 205.97 L 5.06 205.16 L 3.84 204.16 L 2.84 202.94 L 2.03 201.50 L 1.40 199.79 L 0.95 197.72 L 0.69 195.06 L 0.60 189.62 L 0.60 18.38 L 0.69 12.94 L 0.95 10.28 L 1.40 8.21 L 2.03 6.50 L 2.84 5.06 L 3.84 3.84 L 5.06 2.84 L 6.50 2.03 L 8.21 1.40 L 10.28 0.95 L 12.94 0.69 L 18.38 0.60 Z"/></clipPath><path d="M 801.62 0.60 L 807.06 0.69 L 809.72 0.95 L 811.79 1.40 L 813.50 2.03 L 814.94 2.84 L 816.16 3.84 L 817.16 5.06 L 817.97 6.50 L 818.60 8.21 L 819.05 10.28 L 819.31 12.94 L 819.40 18.38 L 819.40 189.62 L 819.31 195.06 L 819.05 197.72 L 818.60 199.79 L 817.97 201.50 L 817.16 202.94 L 816.16 204.16 L 814.94 205.16 L 813.50 205.97 L 811.79 206.60 L 809.72 207.05 L 807.06 207.31 L 801.62 207.40 L 18.38 207.40 L 12.94 207.31 L 10.28 207.05 L 8.21 206.60 L 6.50 205.97 L 5.06 205.16 L 3.84 204.16 L 2.84 202.94 L 2.03 201.50 L 1.40 199.79 L 0.95 197.72 L 0.69 195.06 L 0.60 189.62 L 0.60 18.38 L 0.69 12.94 L 0.95 10.28 L 1.40 8.21 L 2.03 6.50 L 2.84 5.06 L 3.84 3.84 L 5.06 2.84 L 6.50 2.03 L 8.21 1.40 L 10.28 0.95 L 12.94 0.69 L 18.38 0.60 Z" fill="#FFFFFF" stroke="#DFE5EE" stroke-width="1"/><g clip-path="url(#more_clip_light)"><rect x="0" y="0" width="820" height="34" fill="#EEF2F7"/><line x1="0" y1="34" x2="820" y2="34" stroke="#D8E0EA" stroke-width="1"/><line x1="410.0" y1="34" x2="410.0" y2="208" stroke="#E5EAF1" stroke-width="1"/><text x="20" y="21" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#475569" letter-spacing="0.8">PROJECT</text><text x="430.0" y="21" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#475569" letter-spacing="0.8">PROJECT</text><svg x="18.0" y="50" width="26" height="26" viewBox="0 0 600 400">
+  <defs>
+    
+    <linearGradient id="more_0_light_goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF9E6" />
+      <stop offset="25%" stop-color="#F5E4A8" />
+      <stop offset="50%" stop-color="#D4AF37" />
+      <stop offset="75%" stop-color="#AA771C" />
+      <stop offset="100%" stop-color="#694B0B" />
+    </linearGradient>
+
+    
+    <linearGradient id="more_0_light_goldRibbon" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#AA771C" />
+      <stop offset="20%" stop-color="#F5E4A8" />
+      <stop offset="50%" stop-color="#FFF9E6" />
+      <stop offset="80%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#AA771C" />
+    </linearGradient>
+
+    
+    <linearGradient id="more_0_light_midnightNavy" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#141E2E" />
+      <stop offset="100%" stop-color="#070B12" />
+    </linearGradient>
+
+    
+    <linearGradient id="more_0_light_campusFacade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FDFBF7" />
+      <stop offset="100%" stop-color="#E5DEC9" />
+    </linearGradient>
+
+    
+    <radialGradient id="more_0_light_sunburst" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.22" />
+      <stop offset="60%" stop-color="#D4AF37" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  
+  <circle cx="300" cy="180" r="170" fill="url(#more_0_light_sunburst)" />
+
+  
+  
+  <path
+    d="M 120 220 C 120 90, 480 90, 480 220 C 465 195, 410 80, 300 80 C 190 80, 135 195, 120 220 Z"
+    fill="url(#more_0_light_goldRibbon)"
+    opacity="0.9"
+  />
+
+  
+  <path
+    d="M 140 215 C 150 115, 450 115, 460 215 C 445 130, 390 98, 300 98 C 210 98, 155 130, 140 215 Z"
+    fill="url(#more_0_light_midnightNavy)"
+    opacity="0.7"
+  />
+
+  
+  <g fill="url(#more_0_light_goldGrad)" opacity="0.85">
+    
+    <path d="M 365 92 Q 373 85 379 90 Q 385 85 393 92 Q 383 90 379 96 Q 375 90 365 92 Z" />
+    
+    <path d="M 388 108 Q 394 102 399 106 Q 404 102 410 108 Q 402 106 399 111 Q 396 106 388 108 Z" />
+    
+    <path d="M 345 112 Q 350 107 354 110 Q 358 107 363 112 Q 356 110 354 114 Q 352 110 345 112 Z" />
+  </g>
+
+  
+  <g fill="url(#more_0_light_midnightNavy)">
+    
+    <circle cx="130" cy="210" r="28" />
+    <circle cx="155" cy="190" r="32" />
+    <circle cx="185" cy="180" r="30" />
+    <circle cx="215" cy="190" r="28" />
+    
+    <circle cx="470" cy="210" r="28" />
+    <circle cx="445" cy="190" r="32" />
+    <circle cx="415" cy="180" r="30" />
+    <circle cx="385" cy="190" r="28" />
+  </g>
+
+  
+  
+  <g id="more_0_light_campus-left-wing">
+    <polygon points="140,220 225,220 225,145 155,135" fill="url(#more_0_light_campusFacade)" stroke="url(#more_0_light_goldGrad)" stroke-width="1.2" />
+    
+    <polygon points="135,135 225,125 225,145 150,145" fill="url(#more_0_light_midnightNavy)" />
+    
+    <rect x="160" y="155" width="12" height="18" rx="2" fill="#141E2E" />
+    <rect x="180" y="155" width="12" height="18" rx="2" fill="#141E2E" />
+    <rect x="200" y="155" width="12" height="18" rx="2" fill="#141E2E" />
+    <rect x="160" y="182" width="12" height="18" rx="2" fill="#141E2E" />
+    <rect x="180" y="182" width="12" height="18" rx="2" fill="#141E2E" />
+    <rect x="200" y="182" width="12" height="18" rx="2" fill="#141E2E" />
+  </g>
+
+  
+  <g id="more_0_light_campus-right-wing">
+    <polygon points="375,220 460,220 445,135 375,145" fill="url(#more_0_light_campusFacade)" stroke="url(#more_0_light_goldGrad)" stroke-width="1.2" />
+    
+    <polygon points="375,125 465,135 450,145 375,145" fill="url(#more_0_light_midnightNavy)" />
+    
+    <rect x="388" y="155" width="12" height="18" rx="2" fill="#141E2E" />
+    <rect x="408" y="155" width="12" height="18" rx="2" fill="#141E2E" />
+    <rect x="428" y="155" width="12" height="18" rx="2" fill="#141E2E" />
+    <rect x="388" y="182" width="12" height="18" rx="2" fill="#141E2E" />
+    <rect x="408" y="182" width="12" height="18" rx="2" fill="#141E2E" />
+    <rect x="428" y="182" width="12" height="18" rx="2" fill="#141E2E" />
+  </g>
+
+  
+  <g id="more_0_light_clock-tower">
+    
+    <rect x="270" y="105" width="60" height="115" fill="url(#more_0_light_campusFacade)" stroke="url(#more_0_light_goldGrad)" stroke-width="1.5" />
+    
+    
+    <path d="M 285 220 L 285 180 C 285 172, 315 172, 315 180 L 315 220 Z" fill="#141E2E" />
+    
+    
+    <line x1="278" y1="140" x2="278" y2="215" stroke="url(#more_0_light_goldGrad)" stroke-width="1.5" />
+    <line x1="322" y1="140" x2="322" y2="215" stroke="url(#more_0_light_goldGrad)" stroke-width="1.5" />
+
+    
+    <rect x="275" y="85" width="50" height="30" fill="url(#more_0_light_campusFacade)" stroke="url(#more_0_light_goldGrad)" stroke-width="1.2" />
+    
+    
+    <path d="M 275 85 C 275 62, 325 62, 325 85 Z" fill="url(#more_0_light_midnightNavy)" stroke="url(#more_0_light_goldGrad)" stroke-width="1.5" />
+    
+    
+    <line x1="300" y1="62" x2="300" y2="50" stroke="url(#more_0_light_goldGrad)" stroke-width="2.2" stroke-linecap="round" />
+    <circle cx="300" cy="48" r="2.5" fill="url(#more_0_light_goldGrad)" />
+
+    
+    <circle cx="300" cy="100" r="10" fill="#FFFBF2" stroke="url(#more_0_light_goldGrad)" stroke-width="1.5" />
+    
+    <line x1="300" y1="100" x2="300" y2="93" stroke="#141E2E" stroke-width="1.2" stroke-linecap="round" />
+    <line x1="300" y1="100" x2="305" y2="100" stroke="#141E2E" stroke-width="1.2" stroke-linecap="round" />
+  </g>
+
+  
+  <g id="more_0_light_graduation-cap">
+    
+    <path
+      d="M 235 200 C 235 240, 365 240, 365 200 Z"
+      fill="url(#more_0_light_midnightNavy)"
+      stroke="url(#more_0_light_goldGrad)"
+      stroke-width="1.8"
+    />
+    
+    
+    
+    <polygon points="300,145 160,195 300,240 300,145" fill="#0E1624" stroke="url(#more_0_light_goldGrad)" stroke-width="2" />
+    
+    <polygon points="300,145 440,195 300,240 300,145" fill="#182438" stroke="url(#more_0_light_goldGrad)" stroke-width="2" />
+
+    
+    <circle cx="300" cy="192" r="3.5" fill="url(#more_0_light_goldGrad)" />
+
+    
+    <path
+      d="M 302 192 C 340 195, 395 205, 415 235"
+      stroke="#FFF8DC"
+      stroke-width="2.5"
+      stroke-linecap="round"
+      fill="none"
+    />
+    
+    
+    <circle cx="415" cy="237" r="3.5" fill="url(#more_0_light_goldGrad)" />
+    
+    <path
+      d="M 411 240 L 419 240 L 423 280 C 419 283, 411 283, 407 280 Z"
+      fill="url(#more_0_light_goldRibbon)"
+      stroke="#694B0B"
+      stroke-width="0.8"
+    />
+  </g>
+
+  
+  <g id="more_0_light_gold-ribbon-sweep">
+    
+    <path
+      d="M 60 268 C 160 215, 440 215, 540 268 C 440 226, 160 226, 60 268 Z"
+      fill="url(#more_0_light_goldRibbon)"
+    />
+    
+    <path
+      d="M 85 272 C 180 230, 420 230, 515 272 C 420 238, 180 238, 85 272 Z"
+      fill="url(#more_0_light_goldGrad)"
+      opacity="0.6"
+    />
+  </g>
+
+  
+  <g id="more_0_light_years-typography" filter="drop-shadow(0px 8px 16px rgba(0,0,0,0.8))">
+    <text
+      x="300"
+      y="312"
+      text-anchor="middle"
+      fill="url(#more_0_light_goldGrad)"
+      font-family="'Playfair Display', Didot, 'Cinzel', serif"
+      font-size="64"
+      font-weight="900"
+      letter-spacing="4"
+    >
+      2022<tspan fill="#D4AF37" font-weight="700"> – </tspan>2026
+    </text>
+  </g>
+
+  
+  <path
+    d="M 60 326 C 180 295, 420 295, 540 326 C 420 305, 180 305, 60 326 Z"
+    fill="url(#more_0_light_goldRibbon)"
+  />
+
+  
+  <g id="more_0_light_subtitle">
+    <text
+      x="300"
+      y="358"
+      text-anchor="middle"
+      fill="url(#more_0_light_goldGrad)"
+      font-family="'Montserrat', -apple-system, sans-serif"
+      font-size="12"
+      font-weight="900"
+      letter-spacing="10"
+      opacity="0.95"
+    >
+      COLLEGE MEMORIES
+    </text>
+
+    
+    <line x1="160" y1="375" x2="280" y2="375" stroke="url(#more_0_light_goldGrad)" stroke-width="1" opacity="0.6" />
+    
+    
+    <polygon points="300,369 303.5,375 300,381 296.5,375" fill="#FFF9E6" />
+    
+    <line x1="320" y1="375" x2="440" y2="375" stroke="url(#more_0_light_goldGrad)" stroke-width="1" opacity="0.6" />
+  </g>
+</svg><text x="54.0" y="60" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.6" font-weight="650" fill="#0F172A" letter-spacing="-0.15">Batch Memory</text><text x="54.0" y="76" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.6" fill="#475569">Multi-tenant batch archive CMS &amp; ID cards</text><text x="394.0" y="60" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.6" font-weight="600" fill="#60A5FA">Live · Repo</text><path d="M 445.11 50.00 L 449.16 50.18 L 451.05 50.71 L 452.38 51.62 L 453.29 52.95 L 453.82 54.84 L 454.00 58.89 L 454.00 67.11 L 453.82 71.16 L 453.29 73.05 L 452.38 74.38 L 451.05 75.29 L 449.16 75.82 L 445.11 76.00 L 436.89 76.00 L 432.84 75.82 L 430.95 75.29 L 429.62 74.38 L 428.71 73.05 L 428.18 71.16 L 428.00 67.11 L 428.00 58.89 L 428.18 54.84 L 428.71 52.95 L 429.62 51.62 L 430.95 50.71 L 432.84 50.18 L 436.89 50.00 Z" fill="#F1F5F9" stroke="#DCE3EC" stroke-width="0.8"/><text x="441.0" y="67" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#34D399">A&amp;N</text><text x="464.0" y="60" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.6" font-weight="650" fill="#0F172A" letter-spacing="-0.15">Assignment &amp; Notes</text><text x="464.0" y="76" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.6" fill="#475569">UPI links, UTR ledger &amp; DNS MX checks</text><text x="804.0" y="60" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.6" font-weight="600" fill="#34D399">Live · Repo</text><line x1="0.0" y1="92" x2="410.0" y2="92" stroke="#E5EAF1" stroke-width="1"/><path d="M 35.11 108.00 L 39.16 108.18 L 41.05 108.71 L 42.38 109.62 L 43.29 110.95 L 43.82 112.84 L 44.00 116.89 L 44.00 125.11 L 43.82 129.16 L 43.29 131.05 L 42.38 132.38 L 41.05 133.29 L 39.16 133.82 L 35.11 134.00 L 26.89 134.00 L 22.84 133.82 L 20.95 133.29 L 19.62 132.38 L 18.71 131.05 L 18.18 129.16 L 18.00 125.11 L 18.00 116.89 L 18.18 112.84 L 18.71 110.95 L 19.62 109.62 L 20.95 108.71 L 22.84 108.18 L 26.89 108.00 Z" fill="#F1F5F9" stroke="#DCE3EC" stroke-width="0.8"/><text x="31.0" y="125" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#A78BFA">MG</text><text x="54.0" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.6" font-weight="650" fill="#0F172A" letter-spacing="-0.15">Engineering Mind Gym</text><text x="54.0" y="134" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.6" fill="#475569">8 CS tracks, VFS terminal &amp; heap visualizers</text><text x="394.0" y="118" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.6" font-weight="600" fill="#A78BFA">Repo</text><line x1="410.0" y1="92" x2="820.0" y2="92" stroke="#E5EAF1" stroke-width="1"/><path d="M 445.11 108.00 L 449.16 108.18 L 451.05 108.71 L 452.38 109.62 L 453.29 110.95 L 453.82 112.84 L 454.00 116.89 L 454.00 125.11 L 453.82 129.16 L 453.29 131.05 L 452.38 132.38 L 451.05 133.29 L 449.16 133.82 L 445.11 134.00 L 436.89 134.00 L 432.84 133.82 L 430.95 133.29 L 429.62 132.38 L 428.71 131.05 L 428.18 129.16 L 428.00 125.11 L 428.00 116.89 L 428.18 112.84 L 428.71 110.95 L 429.62 109.62 L 430.95 108.71 L 432.84 108.18 L 436.89 108.00 Z" fill="#F1F5F9" stroke="#DCE3EC" stroke-width="0.8"/><text x="441.0" y="125" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#FACC15">TM</text><text x="464.0" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.6" font-weight="650" fill="#0F172A" letter-spacing="-0.15">Royal Gujarati Wedding</text><text x="464.0" y="134" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.6" fill="#475569">Palace portal, SVG mandalas &amp; FFmpeg reels</text><text x="804.0" y="118" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.6" font-weight="600" fill="#FACC15">Live · Repo</text><line x1="0.0" y1="150" x2="410.0" y2="150" stroke="#E5EAF1" stroke-width="1"/><path d="M 35.11 166.00 L 39.16 166.18 L 41.05 166.71 L 42.38 167.62 L 43.29 168.95 L 43.82 170.84 L 44.00 174.89 L 44.00 183.11 L 43.82 187.16 L 43.29 189.05 L 42.38 190.38 L 41.05 191.29 L 39.16 191.82 L 35.11 192.00 L 26.89 192.00 L 22.84 191.82 L 20.95 191.29 L 19.62 190.38 L 18.71 189.05 L 18.18 187.16 L 18.00 183.11 L 18.00 174.89 L 18.18 170.84 L 18.71 168.95 L 19.62 167.62 L 20.95 166.71 L 22.84 166.18 L 26.89 166.00 Z" fill="#F1F5F9" stroke="#DCE3EC" stroke-width="0.8"/><text x="31.0" y="183" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#38BDF8">IH</text><text x="54.0" y="176" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.6" font-weight="650" fill="#0F172A" letter-spacing="-0.15">Irving Homes</text><text x="54.0" y="192" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.6" fill="#475569">9-page real estate portal &amp; tax calculator</text><text x="394.0" y="176" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.6" font-weight="600" fill="#38BDF8">Repo</text><line x1="410.0" y1="150" x2="820.0" y2="150" stroke="#E5EAF1" stroke-width="1"/><svg x="428.0" y="166" width="26" height="26" viewBox="0 0 1024 1024">
+  <title>DevFix Icon</title>
+  <g transform="translate(0.00 30.00) scale(1.32129032)" fill="#FFFFFF" fill-rule="evenodd" stroke="none">
+    <path d="M 491,714 624,714 622,711 620,710 617,710 616,709 534,709 533,710 527,710 526,709 518,709 517,710 502,710 501,711 498,711 497,712 495,712 Z M 0,709 0,714 39,714 38,714 37,713 34,713 33,712 30,712 29,711 25,711 24,710 15,710 14,709 Z M 645,714 675,714 677,712 679,714 679,713 678,713 675,710 674,710 673,709 672,709 671,708 670,708 669,707 656,707 655,708 654,708 653,709 651,709 649,711 648,711 Z M 616,458 608,449 592,445 579,450 568,465 482,466 393,555 380,554 371,558 365,564 360,576 360,583 364,594 370,600 379,604 390,604 399,600 405,594 409,585 409,572 407,567 490,483 570,482 576,490 585,495 599,496 609,491 618,478 619,467 Z M 382,570 387,570 388,571 389,571 393,575 393,576 394,577 394,581 393,582 393,583 392,584 392,585 390,587 389,587 388,588 387,588 386,589 383,589 382,588 381,588 380,587 379,587 377,585 377,584 376,583 376,581 375,580 375,578 376,577 376,576 377,575 377,574 380,571 381,571 Z M 592,461 595,461 596,462 598,462 602,466 602,467 603,468 603,473 602,474 602,475 597,480 590,480 585,475 585,473 584,472 584,469 585,468 585,467 586,466 586,465 588,463 589,463 590,462 591,462 Z M 662,392 654,383 648,380 635,379 624,384 613,398 574,398 543,429 468,429 381,515 362,516 351,504 344,501 332,501 325,504 317,512 314,519 315,535 325,547 342,550 354,544 363,532 388,532 474,446 550,445 582,414 614,414 622,424 631,429 643,430 649,428 660,419 663,413 664,398 Z M 335,516 340,516 341,517 342,517 346,521 346,523 347,524 347,526 346,527 346,529 341,534 335,534 334,533 333,533 329,529 329,522 330,521 330,520 333,517 334,517 Z M 637,395 642,395 643,396 644,396 647,399 647,400 648,401 648,403 649,404 649,405 648,406 648,408 647,409 647,410 645,412 644,412 643,413 642,413 641,414 637,414 636,413 635,413 631,409 631,408 630,407 630,401 635,396 636,396 Z M 362,298 351,287 332,277 316,274 293,276 270,286 249,305 240,318 227,349 185,350 173,353 156,362 137,383 129,405 130,431 140,452 157,467 173,473 223,474 254,451 185,450 170,444 159,432 155,421 156,406 164,390 177,379 191,374 251,374 256,346 264,329 279,313 296,304 315,302 326,305 343,318 349,329 372,321 372,317 Z M 493,198 490,202 488,217 485,222 469,228 456,219 450,218 426,242 426,246 436,261 427,279 407,284 406,320 425,325 428,328 434,343 426,355 424,363 447,385 467,375 483,383 487,403 521,404 524,402 527,385 531,380 546,375 558,384 564,385 588,362 579,341 588,325 605,322 608,319 608,285 605,282 591,280 587,277 581,261 591,247 592,241 570,218 566,218 549,228 532,219 529,199 Z M 502,256 515,256 516,257 520,257 521,258 526,259 536,265 544,273 544,274 548,279 549,283 551,286 551,289 552,290 552,293 553,294 553,307 552,308 552,312 551,313 550,318 544,329 534,339 533,339 528,343 524,345 522,345 518,347 514,347 513,348 500,348 499,347 495,347 489,344 487,344 485,342 479,339 470,330 470,329 468,327 464,319 463,313 462,312 462,295 463,294 463,291 464,290 465,285 471,275 481,265 482,265 487,261 491,259 493,259 497,257 501,257 Z M 582,232 591,241 589,243 580,234 Z M 645,141 561,111 493,110 421,142 362,207 292,196 238,214 180,280 112,298 66,341 43,407 60,488 112,539 183,553 264,528 332,474 391,470 416,440 417,397 377,433 353,426 347,403 382,358 327,368 303,399 301,436 249,480 196,501 152,498 116,472 100,402 132,348 171,327 212,324 235,281 271,253 325,245 381,275 414,217 469,174 523,163 596,181 625,222 626,333 668,360 686,401 681,449 651,490 611,508 500,509 456,554 504,559 386,645 257,547 198,565 270,641 371,701 399,702 524,622 585,555 634,552 679,531 726,469 733,388 711,335 671,298 670,176 Z M 683,308 686,311 687,311 690,314 691,314 702,325 702,326 707,331 707,332 710,335 710,336 712,338 712,339 714,341 714,342 715,343 713,345 711,343 711,342 709,340 709,339 707,337 707,336 704,333 704,332 686,314 685,314 681,310 Z M 568,117 570,115 571,115 572,116 575,116 576,117 578,117 579,118 581,118 582,119 584,119 585,120 587,120 588,121 590,121 591,122 594,122 597,124 602,125 607,128 609,128 610,129 615,130 616,131 617,131 618,132 620,132 625,135 630,136 631,137 632,137 635,139 637,139 644,143 646,143 647,144 650,145 652,147 653,147 661,155 661,156 663,158 663,159 665,162 665,164 666,165 664,167 662,165 659,158 651,150 650,150 645,147 643,149 641,147 642,146 641,145 639,145 632,141 630,141 625,138 623,138 620,136 618,136 615,134 613,134 610,132 608,132 607,131 606,131 605,130 603,130 600,128 598,128 597,127 595,127 594,126 592,126 591,125 589,125 588,124 586,124 585,123 583,123 582,122 580,122 579,121 577,121 576,120 573,120 572,119 570,119 Z M 506,82 401,28 381,25 134,132 123,141 118,154 118,271 122,276 126,276 178,252 178,186 188,176 383,93 437,116 477,98 501,91 505,88 Z M 396,31 398,29 399,30 401,30 446,53 448,53 454,57 456,57 500,79 502,81 500,83 493,79 491,79 489,77 479,72 477,72 440,53 438,53 428,48 426,46 418,42 416,42 398,33 Z"/>
+  </g>
+</svg><text x="464.0" y="176" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.6" font-weight="650" fill="#0F172A" letter-spacing="-0.15">DevFix Techworks</text><text x="464.0" y="192" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.6" fill="#475569">Corporate directory &amp; MongoDB CRM dashboard</text><text x="804.0" y="176" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.6" font-weight="600" fill="#FB923C">Client Build</text></g><path d="M 801.62 0.60 L 807.06 0.69 L 809.72 0.95 L 811.79 1.40 L 813.50 2.03 L 814.94 2.84 L 816.16 3.84 L 817.16 5.06 L 817.97 6.50 L 818.60 8.21 L 819.05 10.28 L 819.31 12.94 L 819.40 18.38 L 819.40 189.62 L 819.31 195.06 L 819.05 197.72 L 818.60 199.79 L 817.97 201.50 L 817.16 202.94 L 816.16 204.16 L 814.94 205.16 L 813.50 205.97 L 811.79 206.60 L 809.72 207.05 L 807.06 207.31 L 801.62 207.40 L 18.38 207.40 L 12.94 207.31 L 10.28 207.05 L 8.21 206.60 L 6.50 205.97 L 5.06 205.16 L 3.84 204.16 L 2.84 202.94 L 2.03 201.50 L 1.40 199.79 L 0.95 197.72 L 0.69 195.06 L 0.60 189.62 L 0.60 18.38 L 0.69 12.94 L 0.95 10.28 L 1.40 8.21 L 2.03 6.50 L 2.84 5.06 L 3.84 3.84 L 5.06 2.84 L 6.50 2.03 L 8.21 1.40 L 10.28 0.95 L 12.94 0.69 L 18.38 0.60 Z" fill="none" stroke="#DFE5EE" stroke-width="1"/></svg>

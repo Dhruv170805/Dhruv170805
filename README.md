@@ -52,16 +52,15 @@ I build full-stack web, desktop, and mobile systems end-to-end—from database s
   <a href="https://restaurant-billing-app-two.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/card-17dine-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/card-17dine-light.svg" /><img src="./assets/cards/card-17dine-dark.svg" alt="17Dine" width="820" /></picture></a>
 </p>
 
-<sub>
-  <strong>Quick Links:</strong>
-  <a href="https://github.com/Dhruv170805/17Bugs-Studio">17Bugs Studio Repo</a> ·
-  <a href="https://portfolio-delta-fawn-p7cwxkrlxn.vercel.app">Portfolio</a> ·
-  <a href="https://github.com/Dhruv170805/17pay">17Pay Repo</a> ·
-  <a href="https://github.com/Dhruv170805/money-tracker">17 Dhana Repo</a> ·
-  <a href="https://github.com/Dhruv170805/restaurant-billing-app">17Dine Repo</a>
-</sub>
-
-<br /><br />
+<p align="center">
+  <sub>
+    <a href="https://github.com/Dhruv170805/17Bugs-Studio">17Bugs Studio</a> ·
+    <a href="https://portfolio-delta-fawn-p7cwxkrlxn.vercel.app">Portfolio</a> ·
+    <a href="https://github.com/Dhruv170805/17pay">17Pay Repo</a> ·
+    <a href="https://github.com/Dhruv170805/money-tracker">17 Dhana Repo</a> ·
+    <a href="https://github.com/Dhruv170805/restaurant-billing-app">17Dine Repo</a>
+  </sub>
+</p>
 
 <details>
 <summary><strong>Architecture notes — Featured Projects</strong></summary>
@@ -81,41 +80,24 @@ I build full-stack web, desktop, and mobile systems end-to-end—from database s
 
 <img src="./assets/logos/print-electronics.png" alt="Print Electronics" height="20" align="middle" /> Internal production platforms architected and built at **Print Electronics Equipment Pvt. Ltd.** (Apr 2026 – Present).
 
-- **CoCab (CT-VMS)** — Fleet booking, multi-tier approvals, live dispatch & offline driver ops  
-  <sub>`.NET 10` · `React 19` · `SignalR` · `EF Core` · `Dapper` · `SQL Server` · `OpenIddict` · `MediatR`</sub>
-- **Field OS** — Cross-platform field ops (Android, iOS, Windows, Web) with offline sync & GPS  
-  <sub>`Flutter` · `Dart` · `Riverpod` · `SQLite` · `.NET 10` · `PostgreSQL` · `SignalR` · `Docker` · `FCM`</sub>
-- **MedSync** — Occupational health, OPD clinical care, pharmacy inventory & statutory PDFs  
-  <sub>`.NET 10` · `React 19` · `Ant Design` · `Zustand` · `SignalR` · `Dapper` · `SQL Server` · `SQLite`</sub>
-- **Office Bell** — Workplace paging & 2 GB file dispatch across Web, PWA & Windows WPF  
-  <sub>`.NET 10` · `SignalR` · `React 19` · `WPF` · `EF Core` · `SQLite` · `Redis` · `JWT`</sub>
-- **NGS License Management** — Offline-first, hardware-locked software licensing (`AES-256` + `RSA-2048`)  
-  <sub>`Next.js` · `NestJS` · `Prisma` · `MongoDB` · `Redis` · `RabbitMQ` · `Rust (FFI)` · `Docker`</sub>
-- **NG VMS Enterprise** — Multi-tenant visitor management with edge biometrics (`face-api.js`) & telemetry  
-  <sub>`Next.js` · `Express` · `MongoDB` · `Redis` · `Socket.IO` · `MinIO` · `Caddy` · `OTel` · `Grafana`</sub>
-- **SLA & Gate Pass** — Leave/on-duty approvals, SLA tracking & QR-code gate pass verification  
-  <sub>`Next.js` · `TanStack Query` · `Express` · `Prisma` · `SQL Server` · `Zod` · `Docker`</sub>
-- **QuoteIT** — Proposal builder with exact `Decimal.js` pricing math & Vitest unit coverage  
-  <sub>`Next.js` · `Prisma` · `SQL Server` · `Auth.js` · `React-PDF` · `Decimal.js` · `Docker`</sub>
-- **NG Meal Planner** — Corporate meal reservations, multi-provider scheduling & billing analytics  
-  <sub>`.NET 10` · `EF Core` · `SQL Server` · `React 19` · `TanStack Query` · `Zustand` · `Docker`</sub>
-- **Enroll** — Multi-tenant biometric enrollment with `sharp` compression & EN/GU/HI i18n  
-  <sub>`Node.js` · `Express` · `MongoDB` · `Sharp` · `JWT` · `Playwright` · `Docker`</sub>
-- **ProCompress** — Client-side batch image compressor & 3:4 cropper (zero server uploads)  
-  <sub>`React` · `TypeScript` · `Vite` · `Web Workers` · `IndexedDB` · `Docker` · `Nginx`</sub>
-- **Digital Display** — Virtualized resource & operations display dashboard  
-  <sub>`React` · `TypeScript` · `Node.js` · `MongoDB` · `Redis` · `Docker`</sub>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/enterprise-grid-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/cards/enterprise-grid-light.svg" />
+    <img src="./assets/cards/enterprise-grid-dark.svg" alt="Enterprise Systems Matrix" width="820" />
+  </picture>
+</p>
 
 <details>
 <summary><strong>Standout engineering decisions — Enterprise Systems</strong></summary>
 
 <br />
 
-- **CoCab (CT-VMS):** Structured with Clean Architecture and architectural boundary tests; uses Transactional Outbox event handling, in-memory dashboard caching, and optimistic concurrency control to prevent double-allocation of vehicles and drivers.
-- **Field OS:** Ships Android, iOS, Windows Desktop, and Web from a single Flutter codebase with offline SQLite sync, modular .NET 10 domain services, and real-time SignalR updates.
-- **Office Bell:** Handles multipart uploads up to 2 GB alongside automated 30-day rolling background storage cleanup across Web Admin, Employee PWA, and Windows WPF clients.
-- **NGS License Management:** Generates encrypted, digitally signed offline license bundles validated client-side in both TypeScript/Node.js and Native Rust FFI.
-- **NG VMS Enterprise:** Offloads face detection to the browser edge via `face-api.js`, stores media in MinIO, and ships full observability with OpenTelemetry, Prometheus, and Grafana behind Caddy.
+- **CoCab (CT-VMS):** Clean Architecture + boundary tests; Transactional Outbox events, in-memory dashboard caching, and optimistic concurrency to prevent double-allocation.
+- **Field OS:** Android, iOS, Windows Desktop & Web from one Flutter codebase with offline SQLite sync, modular .NET 10 services, and SignalR updates.
+- **Office Bell:** Multipart uploads up to 2 GB with automated 30-day rolling background cleanup across Web Admin, Employee PWA, and Windows WPF clients.
+- **NGS License Management:** Offline hardware-locked license bundles (`AES-256` + `RSA-2048`) validated in both TypeScript/Node.js and Native Rust FFI.
+- **NG VMS Enterprise:** Browser-edge face detection (`face-api.js`), MinIO storage, and OpenTelemetry + Prometheus + Grafana observability behind Caddy.
 
 </details>
 
@@ -123,31 +105,54 @@ I build full-stack web, desktop, and mobile systems end-to-end—from database s
 
 ## Open Source
 
-- **[pawanbarbate/Mustro](https://github.com/pawanbarbate/Mustro)** — TypeScript Terminal Cockpit & DAG Boot TUI  
-  Merged PRs **[#11](https://github.com/pawanbarbate/Mustro/pull/11)** & **[#12](https://github.com/pawanbarbate/Mustro/pull/12)**: Authored architecture and keybindings documentation (`README.md`), a codebase audit report (`AUDIT.md`), custom SVG brand assets (`mustro-cockpit.svg`, `mustro-banner.svg`, `mustro-icon.svg`), and updated the repository hero banner and `512×512` app icon.
+<p align="center">
+  <a href="https://github.com/pawanbarbate/Mustro"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/card-mustro-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/card-mustro-light.svg" /><img src="./assets/cards/card-mustro-dark.svg" alt="Mustro Open Source" width="820" /></picture></a>
+</p>
+
+<p align="center">
+  <sub>
+    <a href="https://github.com/pawanbarbate/Mustro">pawanbarbate/Mustro</a> ·
+    Merged PRs: <a href="https://github.com/pawanbarbate/Mustro/pull/11">#11</a> · <a href="https://github.com/pawanbarbate/Mustro/pull/12">#12</a>
+  </sub>
+</p>
 
 ---
 
 ## More Projects
 
-- <img src="./assets/logos/batch-memory.svg" alt="Batch Memory" width="16" height="16" align="middle" /> **Batch Memory** — Multi-tenant batch archive CMS with custom `/site/[slug]` URLs, live CSS theming & Canvas 2D ID card export · [Live](https://batch-memory-2022-2026.vercel.app) · [Repo](https://github.com/Dhruv170805/batch-memory-2022-2026)
-- **Assignment & Notes** — Academic portal with dynamic `upi://pay` links, UTR verification ledger & async DNS MX email validation · [Live](https://lasttimeassignment.in) · [Repo](https://github.com/Dhruv170805/assigment---notes)
-- **Engineering Mind Gym** — Interactive CS platform with 8 tracks, an in-browser Virtual Filesystem (VFS) terminal & heap visualizers · [Repo](https://github.com/Dhruv170805/codegym)
-- **Royal Gujarati Wedding (T-M)** — Interactive palace invitation portal, procedural SVG mandalas & Playwright + FFmpeg 1080×1920 reel pipeline · [Live](https://dhruv170805.github.io/T-M/) · [Repo](https://github.com/Dhruv170805/T-M)
-- **Irving Homes** — 9-page luxury real estate portal with mortgage/tax amortization calculator & URL-persisted filters · [Repo](https://github.com/Dhruv170805/real_estate)
-- <img src="./assets/logos/devfix.svg" alt="DevFix Techworks" width="16" height="16" align="middle" /> **DevFix Techworks** — Next.js 15 corporate service directory paired with an internal MongoDB CRM dashboard · <sub>Client Build</sub>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/more-projects-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/cards/more-projects-light.svg" />
+    <img src="./assets/cards/more-projects-dark.svg" alt="More Projects" width="820" />
+  </picture>
+</p>
 
-<sub>Also on GitHub: **AI-Image-Detective** (JS) · **MentorOSS** ([Live](https://mentoross-two.vercel.app)) · **Car-Price-Predictor** (ML) · **Phone-private-server** (JS) · **Web-Scraping / Table_data** (Python / Selenium)</sub>
+<p align="center">
+  <sub>
+    <strong>Batch Memory:</strong> <a href="https://batch-memory-2022-2026.vercel.app">Live</a> / <a href="https://github.com/Dhruv170805/batch-memory-2022-2026">Repo</a> &nbsp;·&nbsp;
+    <strong>Assignment &amp; Notes:</strong> <a href="https://lasttimeassignment.in">Live</a> / <a href="https://github.com/Dhruv170805/assigment---notes">Repo</a> &nbsp;·&nbsp;
+    <strong>Mind Gym:</strong> <a href="https://github.com/Dhruv170805/codegym">Repo</a> &nbsp;·&nbsp;
+    <strong>T-M Wedding:</strong> <a href="https://dhruv170805.github.io/T-M/">Live</a> / <a href="https://github.com/Dhruv170805/T-M">Repo</a> &nbsp;·&nbsp;
+    <strong>Irving Homes:</strong> <a href="https://github.com/Dhruv170805/real_estate">Repo</a>
+  </sub>
+</p>
+
+<p align="center">
+  <sub>Also on GitHub: <strong>AI-Image-Detective</strong> (JS) · <strong>MentorOSS</strong> (<a href="https://mentoross-two.vercel.app">Live</a>) · <strong>Car-Price-Predictor</strong> (ML) · <strong>Phone-private-server</strong> (JS) · <strong>Web-Scraping</strong> (Python / Selenium)</sub>
+</p>
 
 ---
 
 ## Tech Stack
 
-- **Languages & UI:** TypeScript · JavaScript · C# (.NET 10) · Dart (Flutter) · Kotlin (Android) · Rust (FFI) · React 18/19 · Next.js 15/16 · NestJS · Tailwind CSS v4 · SQL
-- **Backend & Real-Time:** Node.js · Express · ASP.NET Core · EF Core · Dapper · MediatR · SignalR · Socket.IO · Server-Sent Events (SSE) · RabbitMQ · REST · WebSockets
-- **Data & Storage:** PostgreSQL · Microsoft SQL Server · MongoDB · SQLite · Prisma · Drizzle · Redis · Supabase · MinIO · IndexedDB
-- **Cloud & Observability:** Docker · AWS · GCP · Caddy · Nginx · GitHub Actions · Jenkins · OpenTelemetry · Prometheus · Grafana · Linux
-- **Architecture & Security:** Clean Architecture · pnpm / Turborepo · Vitest · Playwright · Zod v4 · RBAC · AES-256 · RSA-2048 · HMAC-SHA256 · ML-DSA-65 · ML-KEM-768
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/cards/stack-light.svg" />
+    <img src="./assets/cards/stack-dark.svg" alt="Tech Stack" width="820" />
+  </picture>
+</p>
 
 ---
 
