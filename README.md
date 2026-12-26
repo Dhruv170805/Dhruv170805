@@ -1,12 +1,9 @@
 <p align="center">
-  <img src="./assets/avatar.png" width="124" height="124" alt="Dhruv Patel — 17 Bugs" />
-</p>
-
-<h1 align="center">Dhruv Patel</h1>
-
-<p align="center">
-  <strong>Full-Stack Developer — Web, Desktop, Mobile &amp; Real-Time Systems</strong><br />
-  <sub>Anand / Vadodara, Gujarat, India · Print Electronics Equipment Pvt. Ltd. · B.E. Computer Engineering (June 2026)</sub>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/cards/hero-light.svg" />
+    <img src="./assets/cards/hero-dark.svg" alt="Dhruv Patel — Full-Stack Developer" width="820" />
+  </picture>
 </p>
 
 <p align="center">
@@ -28,9 +25,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/snapshot-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/cards/snapshot-light.svg" />
-    <img src="./assets/cards/snapshot-dark.svg" alt="Developer Snapshot" width="820" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/id-dashboard-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/cards/id-dashboard-light.svg" />
+    <img src="./assets/cards/id-dashboard-dark.svg" alt="17 Bugs Developer ID Pass and Verified Snapshot" width="820" />
   </picture>
 </p>
 
@@ -168,9 +165,13 @@ I build full-stack web, desktop, and mobile systems end-to-end—from database s
 ---
 
 <p align="center">
-  <sub>Interested in discussing system architecture, full-stack roles, or collaborating on a project?</sub>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/cta-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/cards/cta-light.svg" />
+    <img src="./assets/cards/cta-dark.svg" alt="Let's build something reliable" width="820" />
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/dhruv-patel-3a3063266"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/buttons/linkedin-light.svg" /><img src="./assets/buttons/linkedin-dark.svg" alt="LinkedIn" height="32" /></picture></a> <a href="mailto:dhruvpatel2178@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/buttons/email-light.svg" /><img src="./assets/buttons/email-dark.svg" alt="Email" height="32" /></picture></a>
+  <a href="https://portfolio-delta-fawn-p7cwxkrlxn.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/buttons/portfolio-light.svg" /><img src="./assets/buttons/portfolio-dark.svg" alt="Portfolio" height="32" /></picture></a> <a href="https://www.linkedin.com/in/dhruv-patel-3a3063266"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/buttons/linkedin-light.svg" /><img src="./assets/buttons/linkedin-dark.svg" alt="LinkedIn" height="32" /></picture></a> <a href="mailto:dhruvpatel2178@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/buttons/email-light.svg" /><img src="./assets/buttons/email-dark.svg" alt="Email" height="32" /></picture></a> <a href="https://github.com/Dhruv170805/17Bugs-Studio"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/studio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/buttons/studio-light.svg" /><img src="./assets/buttons/studio-dark.svg" alt="17Bugs Studio" height="32" /></picture></a>
 </p>
