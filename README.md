@@ -21,8 +21,6 @@
   </sub>
 </p>
 
-<br />
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/id-dashboard-dark.svg" />
