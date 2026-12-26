@@ -29,8 +29,6 @@
   </picture>
 </p>
 
-I build full-stack web, desktop, and mobile systems end-to-end—from database schema design and offline-first sync to containerized deployment. Most of my recent work focuses on replacing manual enterprise workflows and shipping shared monorepo architectures.
-
 ---
 
 ## Featured Projects
@@ -48,6 +46,14 @@ I build full-stack web, desktop, and mobile systems end-to-end—from database s
 </p>
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/featured-notes-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/cards/featured-notes-light.svg" />
+    <img src="./assets/cards/featured-notes-dark.svg" alt="Featured Projects Architecture Notes" width="820" />
+  </picture>
+</p>
+
+<p align="center">
   <sub>
     <a href="https://github.com/Dhruv170805/17Bugs-Studio">17Bugs Studio</a> ·
     <a href="https://portfolio-delta-fawn-p7cwxkrlxn.vercel.app">Portfolio</a> ·
@@ -56,18 +62,6 @@ I build full-stack web, desktop, and mobile systems end-to-end—from database s
     <a href="https://github.com/Dhruv170805/restaurant-billing-app">17Dine Repo</a>
   </sub>
 </p>
-
-<details open>
-<summary><strong>Architecture notes — Featured Projects</strong></summary>
-
-<br />
-
-- **17Bugs Studio:** Orchestrates `17Bugs Portfolio` (QuickLook workspace, MDX journal & `/studio` Control Plane), `17Dine`, `Dhana`, `Biodata`, and `codegym` alongside shared `@repo/ui`, `@repo/motion`, `@repo/pay`, `@repo/utils`, and `@repo/tailwind-config` packages. Shared Node.js services handle XSS-safe document rendering (`17Docs`) and room-based Socket.IO event broadcasts (`17Realtime`).
-- **17Pay:** Parses real-time UPI notifications via regex on Android, streams live payment states over Server-Sent Events (SSE), ships a typed `@repo/pay` SDK with unit/integration tests, and exposes post-quantum cryptography endpoints using `ML-DSA-65` signatures and `ML-KEM-768` key encapsulation via `@repo/utils/pqc`.
-- **17 Dhana (धन):** Implements a 5-column Digital Bank Passbook with `TransactionRevision` audit history, dynamic AMFI SIP backfill with Newton-Raphson XIRR, Winsorized EWMA + median cashflow forecasting with custom SVG charts, and self-learning SMS/SIP matching (merchant memory + Naive Bayes) backed by PostgreSQL CI with Playwright E2E tests.
-- **17Dine:** Combines real-time kitchen display updates via Socket.IO, multi-table order tracking, public QR menu pages, and ingredient-level recipe Bill of Materials (BOM) inventory deduction.
-
-</details>
 
 ---
 
@@ -81,18 +75,13 @@ I build full-stack web, desktop, and mobile systems end-to-end—from database s
   </picture>
 </p>
 
-<details open>
-<summary><strong>Standout engineering decisions — Enterprise Systems</strong></summary>
-
-<br />
-
-- **CoCab (CT-VMS):** Clean Architecture + boundary tests; Transactional Outbox events, in-memory dashboard caching, and optimistic concurrency to prevent double-allocation.
-- **Field OS:** Android, iOS, Windows Desktop & Web from one Flutter codebase with offline SQLite sync, modular .NET 10 services, and SignalR updates.
-- **Office Bell:** Multipart uploads up to 2 GB with automated 30-day rolling background cleanup across Web Admin, Employee PWA, and Windows WPF clients.
-- **NGS License Management:** Offline hardware-locked license bundles (`AES-256` + `RSA-2048`) validated in both TypeScript/Node.js and Native Rust FFI.
-- **NG VMS Enterprise:** Browser-edge face detection (`face-api.js`), MinIO storage, and OpenTelemetry + Prometheus + Grafana observability behind Caddy.
-
-</details>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/enterprise-notes-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/cards/enterprise-notes-light.svg" />
+    <img src="./assets/cards/enterprise-notes-dark.svg" alt="Enterprise Engineering Decisions" width="820" />
+  </picture>
+</p>
 
 ---
 
@@ -131,10 +120,6 @@ I build full-stack web, desktop, and mobile systems end-to-end—from database s
   </sub>
 </p>
 
-<p align="center">
-  <sub>Also on GitHub: <strong>AI-Image-Detective</strong> (JS) · <strong>MentorOSS</strong> (<a href="https://mentoross-two.vercel.app">Live</a>) · <strong>Car-Price-Predictor</strong> (ML) · <strong>Phone-private-server</strong> (JS) · <strong>Web-Scraping</strong> (Python / Selenium)</sub>
-</p>
-
 ---
 
 ## Tech Stack
@@ -151,14 +136,13 @@ I build full-stack web, desktop, and mobile systems end-to-end—from database s
 
 ## Experience & Education
 
-- **Full Stack Developer** — Print Electronics Equipment Pvt. Ltd. (Vadodara) · <sub>Apr 2026 – Present</sub>
-- **Microsoft Elevate Program** — Microsoft / GTU (by Fice) — Azure, Data & Deployment · <sub>Jan 2026 – Mar 2026</sub>
-- **AI/ML Intern** — Sparks To Ideas (Ahmedabad) · <sub>2024</sub>
-- **Data Analyst Intern** — CSRBOX (Ahmedabad) · <sub>2024</sub>
-- **B.E. Computer Engineering** — K.J. Institute of Engineering and Technology, GTU (CGPA 8.4/10) · <sub>2022 – June 2026</sub>
-
-<sub>**Certifications:** AWS Solutions Architecture Job Simulation · Microsoft Elevate (Azure/Cloud) · IBM Get Started with Data · Database Administration (Skill India)</sub><br />
-<sub>**Languages:** English (Professional) · Hindi (Professional) · Gujarati (Native)</sub>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/experience-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/cards/experience-light.svg" />
+    <img src="./assets/cards/experience-dark.svg" alt="Experience and Education" width="820" />
+  </picture>
+</p>
 
 ---
 
